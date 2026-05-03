@@ -1,0 +1,9 @@
+node_modules/
+.env
+.DS_Store
+
+# Test and local cache artifacts
+coverage/
+.nyc_output/
+dist/
+build/
